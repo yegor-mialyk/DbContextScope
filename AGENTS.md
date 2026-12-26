@@ -123,15 +123,17 @@ public class UserService
 
 ## Build and Test
 
+**SDK requirement**: Use the .NET 11 SDK to build this project.
+
 **Build**: `dotnet build`
 
 **Project configuration** (`EntityFrameworkCore.DbContextScope.csproj`):
-- `TargetFramework`: `net10.0`
+- `TargetFramework`: `net11.0`
 - `Nullable`: `enable`
 - `LangVersion`: `latest`
 - `ImplicitUsings`: `enable`
 - `AnalysisLevel`: `latest`
-- EF Core package: `Microsoft.EntityFrameworkCore.Relational` (currently `10.0.12`)
+- EF Core package: `Microsoft.EntityFrameworkCore.Relational`
 
 ## Anti-Patterns to Avoid
 
